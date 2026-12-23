@@ -8,6 +8,7 @@ SYMBOL_TO_CGID = {
     "ETH": "ethereum",
     "USDT": "tether",
     "WBTC": "wrapped-bitcoin",
+    "XNO": "nano",
 }
 
 
